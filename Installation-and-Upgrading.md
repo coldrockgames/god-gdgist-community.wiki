@@ -27,7 +27,7 @@ Regardless of your chosen installation vector, you must explicitly enable the to
 2. Locate **GDGist** in the list.
 3. Check the **Enable** box. The GDGist dock will instantly initialize in your editor UI.
 
-[SCREENSHOT: The Godot Project Settings window open on the Plugins tab | HIGHLIGHT: The checked "Enable" box next to the GDGist plugin entry]
+<img width="1202" height="229" alt="image" src="https://github.com/user-attachments/assets/bbc220ae-f9e2-4118-953f-db7b7753cdb7" />
 
 ---
 
@@ -42,4 +42,4 @@ The upgrade process is a seamless, drop-in replacement. You do not need to unins
 3. The archive is pre-configured with the exact `addons/coldrock-gdgist/` directory structure. Allow your operating system to merge the folders and overwrite the existing Community Edition files.
 4. If Godot is currently open, toggle the plugin off and on via **Project Settings > Plugins**, or simply reload the project. The core architecture will automatically detect the Pro binaries and unlock the advanced feature set.
 
-[SCREENSHOT: A file explorer window showing the extraction of the Pro zip file merging with the existing addons/coldrock-gdgist directory | HIGHLIGHT: The OS-level overwrite/merge confirmation dialog]
+![upgrading](https://github.com/coldrockgames/god-gdgist-community/blob/38bce6a15344911c4103fef2ec8a32690510c673/assets/wiki/upgrading.gif)
