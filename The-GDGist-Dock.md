@@ -1,5 +1,3 @@
-# The GDGist Dock
-
 |||
 |---|---|
 |<img width="286" height="331" alt="image" src="https://github.com/user-attachments/assets/87763ca7-4e80-43dc-90bf-f50464bd1beb" />|The GDGist Dock is the primary visual interface<br/>and structural hub for managing your project-local code snippets.<br/><br/>It seamlessly embeds into the Godot Editor's panel layout,<br/>completely replacing the need for external note-taking<br/>applications or floating text documents.|
