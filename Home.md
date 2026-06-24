@@ -1,4 +1,4 @@
-![wiki-banner](https://github.com/coldrockgames/god-gdgist-community/blob/9e07aa9fd78d04910592221c61c46281e6b4d83e/assets/wiki-banner.png)
+![wiki-banner](https://github.com/coldrockgames/god-gdgist-community/blob/9e07aa9fd78d04910592221c61c46281e6b4d83e/assets/wiki/wiki-banner.png)
 
 **Getting Started**
 * [Introduction](Introduction) - A high-level architectural overview of GDGist and its data-driven core.
