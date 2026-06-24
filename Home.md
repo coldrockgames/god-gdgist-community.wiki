@@ -9,12 +9,11 @@
 * [The GDGist Dock](The-GDGist-Dock) - A breakdown of the primary custom tree dock UI, drag-and-drop mechanics, and syntax-highlighted tooltips.
 
 **Community Features**
-* [Project-Local Snippets](Project-Local-Snippets) - Managing and formatting code snippets safely isolated within your project's hidden `.gdgist` directory.
+* [Creating and Editing Gists](Creating-And-Editing) - Learn how to extract Gists from code and read about the features of the Gist Editor.
 * [Context-Aware Insertion](Context-Aware-Insertion) - Mastering the `Alt+.` contextual menu and how the plugin parses GDScript inheritance to filter boilerplate.
 
 **Pro Features**
-* [Global Gists](Global-Gists) - Creating and accessing cross-project snippets persisted at the OS user data level.
-* [Editor Scripts (Warp Drive)](Editor-Scripts) - Writing and executing raw GDScript directly in IDE memory to modify resources without project pollution.
+* [Editor Scripts](Editor-Scripts) - Writing and executing raw GDScript directly in IDE memory to modify resources without project pollution.
 * [Interface Extractor](Interface-Extractor) - Utilizing the custom parser to automatically generate deployable snippets from virtual and abstract method signatures.
 
 **Settings**
