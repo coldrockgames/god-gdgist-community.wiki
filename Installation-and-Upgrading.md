@@ -1,7 +1,3 @@
-# Installation & Upgrading
-
-Installing and updating GDGist follows standard Godot Engine deployment paradigms. The Community Edition is distributed via public channels, while the Pro Edition acts as a structural overlay.
-
 ## Installing the Community Edition
 
 You can integrate the core GDGist engine into your project using any of the following methods:
