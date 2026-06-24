@@ -1,5 +1,5 @@
 **Wiki Root**
-[[Home]]
+* [[Home]]
 
 **Getting Started**
 * [Introduction](Introduction)
