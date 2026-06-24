@@ -42,7 +42,5 @@ The upgrade process is a seamless, drop-in replacement. You do not need to unins
 3. The archive is pre-configured with the exact `addons/coldrock-gdgist/` directory structure. Allow your operating system to merge the folders and overwrite the existing Community Edition files.
 4. If Godot is currently open, toggle the plugin off and on via **Project Settings > Plugins**, or simply reload the project. The core architecture will automatically detect the Pro binaries and unlock the advanced feature set.
 
-![upgrading](https://github.com/coldrockgames/god-gdgist-community/blob/38bce6a15344911c4103fef2ec8a32690510c673/assets/wiki/upgrading.gif)
-
 > [!NOTE]
 > After extracting the pro version into your project, make sure you click `Project -> Reload Current Project` to enable the Pro features!
