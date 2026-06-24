@@ -1,3 +1,6 @@
+**Wiki Root**
+[[Home]]
+
 **Getting Started**
 * [Introduction](Introduction)
 * [Installation & Upgrading](Installation-and-Upgrading)
