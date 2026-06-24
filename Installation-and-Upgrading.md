@@ -6,9 +6,9 @@ Installing and updating GDGist follows standard Godot Engine deployment paradigm
 
 You can integrate the core GDGist engine into your project using any of the following methods:
 
-**Method A: IDE AssetLib (Recommended)**
+**Method A: IDE Asset Store (Recommended)**
 1. Open your project in the Godot Editor.
-2. Navigate to the **AssetLib** workspace tab.
+2. Navigate to the **Asset Store** workspace tab.
 3. Search for **GDGist**.
 4. Download and install the package.
 
@@ -18,7 +18,7 @@ You can integrate the core GDGist engine into your project using any of the foll
 Navigate to the official [Godot Web Asset Store](https://store.godotengine.org/), search for GDGist, download the archive, and extract it into your project's root directory.
 
 **Method C: GitHub Releases**
-Download the latest release `.zip` directly from the GitHub repository. Extract the contents so the plugin resides precisely at `res://addons/coldrock-gdgist/`.
+Download the [latest release](https://github.com/coldrockgames/god-gdgist-community/releases/latest) `.zip` directly from this GitHub repository. Extract the contents so the plugin resides precisely at `res://addons/coldrock-gdgist/`.
 
 ### Enabling the Plugin
 
