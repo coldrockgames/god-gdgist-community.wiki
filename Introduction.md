@@ -1,4 +1,4 @@
-# Introduction: GDGist Overview
+# GDGist Overview
 
 GDGist is a deeply integrated, highly specialized IDE Code Snippet Manager built specifically for the Godot Engine (version 4.6 and above). Unlike generic clipboard savers, GDGist is engineered as a **contextual workflow automation tool** designed Godot developers, software architects and technical designers. 
 
