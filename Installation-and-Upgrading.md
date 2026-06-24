@@ -9,10 +9,9 @@ You can integrate the core GDGist engine into your project using any of the foll
 **Method A: IDE Asset Store (Recommended)**
 1. Open your project in the Godot Editor.
 2. Navigate to the **Asset Store** workspace tab.
-3. Search for **GDGist**.
+3. Search for **GDGist** or use this [direct link](https://store.godotengine.org/asset/coldrock-games/gdgist-community-edition/).
 4. Download and install the package.
 
-[SCREENSHOT: The Godot Editor AssetLib tab showing the GDGist search result | HIGHLIGHT: The "Download" and "Install" buttons in the plugin preview window]
 
 **Method B: Web Asset Store**
 Navigate to the official [Godot Web Asset Store](https://store.godotengine.org/), search for GDGist, download the archive, and extract it into your project's root directory.
