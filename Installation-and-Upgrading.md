@@ -44,5 +44,5 @@ The upgrade process is a seamless, drop-in replacement. You do not need to unins
 
 ![upgrading](https://github.com/coldrockgames/god-gdgist-community/blob/38bce6a15344911c4103fef2ec8a32690510c673/assets/wiki/upgrading.gif)
 
-> [!ATTENTION]
+> [!NOTE]
 > After extracting the pro version into your project, make sure you click `Project -> Reload Current Project` to enable the Pro features!
