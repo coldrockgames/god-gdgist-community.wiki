@@ -7,7 +7,6 @@
 * [The GDGist Dock](The-GDGist-Dock)
 
 **Working with GDGist**
-* [Creating and Editing Gists](Creating-And-Editing)
 * [[Creating and Editing Gists]]
 * [[Context‐Aware Insertion]]
 
