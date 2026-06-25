@@ -10,7 +10,7 @@
 
 **Community Features**
 * [Creating and Editing Gists](Creating-And-Editing) - Learn how to extract Gists from code and read about the features of the Gist Editor.
-* [Context-Aware Insertion](Context-Aware-Insertion) - Mastering the `Alt+.` contextual menu and how the plugin parses GDScript inheritance to filter boilerplate.
+* [Context-Aware Insertion](Context-Aware-Insertion) - Mastering the `RAlt+.` contextual menu and how the plugin parses GDScript inheritance to filter boilerplate.
 
 **Pro Features**
 * [Editor Scripts](Editor-Scripts) - Writing and executing raw GDScript directly in IDE memory to modify resources without project pollution.
