@@ -3,9 +3,9 @@
 
 **Getting Started**
 * [[Introduction]]
-* [Installation & Upgrading](Installation-and-Upgrading)
 * [[Installation & Upgrading]]
 * [The GDGist Dock](The-GDGist-Dock)
+* [[The GDGist Dock]]
 
 **Working with GDGist**
 * [[Creating and Editing Gists]]
