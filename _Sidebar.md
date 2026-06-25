@@ -9,7 +9,7 @@
 **Working with GDGist**
 * [Creating and Editing Gists](Creating-And-Editing)
 * [[Creating and Editing Gists]]
-* [[Context Aware Insertion]]
+* [[Context-Aware-Insertion]]
 
 **Pro Features**
 * [Editor Scripts (Warp Drive)](Editor-Scripts)
