@@ -31,10 +31,10 @@ Pressing the Run Script button evaluates the code directly in memory; it does no
 ## Automation Use-Cases
 Because Editor Scripts can interface with the entirety of Godot's editor API, they are incredibly versatile for deep project refactoring:
 
-* IDE Interaction & Batch Operations: Querying get_editor_interface().get_selection() to grab the currently selected nodes in the scene tree to batch-rename them, reassign materials, or strictly enforce naming conventions.
+* **IDE Interaction & Batch Operations:** Querying get_editor_interface().get_selection() to grab the currently selected nodes in the scene tree to batch-rename them, reassign materials, or strictly enforce naming conventions.
 
-* Code Refactoring & Formatting: Accessing the active ScriptEditor, grabbing the currently selected text or cursor position, and automatically reformatting complex data structures or injecting generated code natively into the open script.
+* **Code Refactoring & Formatting:** Accessing the active ScriptEditor, grabbing the currently selected text or cursor position, and automatically reformatting complex data structures or injecting generated code natively into the open script.
 
-* Resource Generation: Automatically slicing large sprite sheets into hundreds of individual .tres AtlasTexture resources to optimize GPU draw calls, or procedurally building standardized CollisionShapes for an entire directory of meshes.
+* **Resource Generation:** Automatically slicing large sprite sheets into hundreds of individual .tres AtlasTexture resources to optimize GPU draw calls, or procedurally building standardized CollisionShapes for an entire directory of meshes.
 
-* AI Prompt Generation: The bundled "AI Prompter" script utilizes get_editor_interface().get_resource_filesystem() to grab selected files and concatenate their raw text into a single clipboard string for rapid LLM context injection.
+* **AI Prompt Generation:** The bundled "AI Prompter" script utilizes get_editor_interface().get_resource_filesystem() to grab selected files and concatenate their raw text into a single clipboard string for rapid LLM context injection.
