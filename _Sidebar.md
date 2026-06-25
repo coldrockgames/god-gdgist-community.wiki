@@ -4,7 +4,6 @@
 **Getting Started**
 * [[Introduction]]
 * [[Installation & Upgrading]]
-* [The GDGist Dock](The-GDGist-Dock)
 * [[The GDGist Dock]]
 
 **Working with GDGist**
@@ -13,13 +12,13 @@
 
 
 **Pro Features**
-* [Editor Scripts (Warp Drive)](Editor-Scripts)
-* [Interface Extractor](Interface-Extractor)
+* [[Editor Scripts]]
+* [[Interface Extractor]]
 
 **Settings**
-* [Configuration & Preferences](Configuration-and-Preferences)
+* [[Configuration & Preferences]]
 
 **Workflows & Examples**
-* [Automating Editor Tasks](Automating-Editor-Tasks)
-* [Bundled Pro Scripts](Bundled-Pro-Scripts)
-* [Snippet Architecture Patterns](Snippet-Architecture-Patterns)
+* [[Automating Editor Tasks]]
+* [[Bundled Pro Scripts]]
+* [[Snippet Architecture Patterns]]
