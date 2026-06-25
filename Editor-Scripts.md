@@ -17,8 +17,8 @@ func _run() -> void:
 
 When writing Editor Scripts, you have full architectural access to the active workspace. Critical inherited methods include:
 
-* get_scene(): Returns the root Node of the currently open scene tab, allowing you to recursively traverse and modify the active scene tree.
-* get_editor_interface(): Returns the EditorInterface singleton. This provides direct hooks into the script editor, the file system dock, and current user selections.
+* `get_scene()`: Returns the root Node of the currently open scene tab, allowing you to recursively traverse and modify the active scene tree.
+* `get_editor_interface()`: Returns the EditorInterface singleton. This provides direct hooks into the script editor, the file system dock, and current user selections.
 
 ## The Execution Environment
 Opening an Editor Script snippet in GDGist displays a dedicated execution window containing the script editor and run controls.
