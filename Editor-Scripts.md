@@ -1,4 +1,4 @@
-The GDGist Pro Edition unlocks the ability to define and execute raw Godot `EditorScript` objects directly from your snippet library. This completely eliminates the need to pollute your project's FileSystem with temporary `tool` scripts just to perform one-off batch operations or IDE automation.
+The GDGist Pro Edition unlocks the ability to define and execute raw Godot `EditorScript` objects directly from your snippet library. This completely eliminates the need to pollute your project's FileSystem with temporary `@tool` scripts just to perform one-off batch operations or IDE automation.
 
 ## Godot's `EditorScript` Class
 
