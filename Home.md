@@ -1,8 +1,5 @@
 ![wiki-banner](https://github.com/coldrockgames/god-gdgist-community/blob/b1659bad4fc48b384c2b869fe3a2d753e44a6e93/assets/wiki/wiki-banner.png)
 
-> [!NOTE]  
-> This wiki is under construction and currently being built up for the release of the plugin!
-
 **Getting Started**
 * [Introduction](Introduction) - A high-level architectural overview of GDGist and its data-driven core.
 * [Installation & Upgrading](Installation-and-Upgrading) - Standard AssetLib installation steps and instructions for integrating the Pro Edition directory.
