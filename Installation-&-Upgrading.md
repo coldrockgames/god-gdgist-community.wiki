@@ -22,7 +22,7 @@ Regardless of your chosen installation vector, you must explicitly enable the to
 2. Locate **GDGist** in the list.
 3. Check the **Enable** box. The GDGist dock will instantly initialize in your editor UI.
 
-<img width="1202" height="229" alt="image" src="https://github.com/user-attachments/assets/bbc220ae-f9e2-4118-953f-db7b7753cdb7" />
+<img width="792" height="229" alt="shot" src="https://github.com/user-attachments/assets/42fd00b6-42fb-443e-94da-e06c0119e286" />
 
 ---
 
